@@ -1,0 +1,9 @@
+# Face data
+data/
+
+# Python cache
+_pycache_/
+*.pyc
+
+# Attendance log
+attendance.csv
